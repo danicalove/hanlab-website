@@ -7,6 +7,10 @@ layout = "page"
 
 ## Laboratory Events
 
+**2026 November**
+- **Happy birthday to Dongzhen~**
+{{< gallery dir="/img/events/2026-11-birthday/" />}}
+
 **2026 October**
 - **Happy birthday to Yuejia~**
 {{< gallery dir="/img/events/2026-10-birth/" />}}
